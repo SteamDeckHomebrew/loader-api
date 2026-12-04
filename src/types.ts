@@ -1,4 +1,5 @@
 import type { ComponentType, JSX, ReactNode } from 'react';
+import type { QuickAccessTab } from '@decky/ui';
 import { RouteProps } from 'react-router';
 
 export type RoutePatch = (route: RouteProps) => RouteProps;
@@ -10,6 +11,31 @@ export interface RouterHook {
   removeRoute(path: string): void;
   removePatch(path: string, patch: RoutePatch): void;
   removeGlobalComponent(name: string): void;
+}
+
+export interface Tab {
+  id: QuickAccessTab | number;
+  title: ReactNode;
+  content: ReactNode;
+  icon: ReactNode;
+}
+
+export interface TabData {
+  key: QuickAccessTab | number;
+  title: ReactNode;
+  tab: ReactNode;
+  panel: ReactNode; // the component
+  decky?: boolean;
+  initialVisibility?: boolean;
+}
+
+export type TabPatch = (tab: TabData) => TabData;
+
+export interface TabsHook {
+  add(tab: Tab): void;
+  removeById(id: QuickAccessTab | number): void;
+  addPatch(tab: QuickAccessTab | number, patch: TabPatch): TabPatch;
+  removePatch(tab: QuickAccessTab | number, patch: TabPatch): void;
 }
 
 export interface ToastData {

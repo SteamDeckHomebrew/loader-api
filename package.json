@@ -76,5 +76,8 @@
       "style": "module",
       "parser": "typescript"
     }
+  },
+  "dependencies": {
+    "@decky/ui": "^5.0.1"
   }
 }

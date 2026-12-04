@@ -13,6 +13,7 @@
     "noImplicitThis": true,
     "noImplicitAny": true,
     "strict": true,
+    "skipLibCheck": true,
     "removeComments": true,
     "allowSyntheticDefaultImports": true
   },

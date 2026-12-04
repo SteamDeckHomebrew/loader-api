@@ -3,11 +3,11 @@
 import _manifest from '@decky/manifest';
 
 export * from "./types";
-import type { DeckyRequestInit, DefinePluginFn, FilePickerRes, FileSelectionType, RouterHook, Toaster } from './types';
+import type { DeckyRequestInit, DefinePluginFn, FilePickerRes, FileSelectionType, RouterHook, TabsHook, Toaster } from './types';
 // Prevents it from being duplicated in output.
 const manifest = _manifest;
 
-const API_VERSION = 2;
+const API_VERSION = 3;
 
 if (!manifest?.name) {
   throw new Error('[@decky/api]: Failed to find plugin manifest.');
@@ -56,6 +56,7 @@ export const addEventListener: <Args extends any[] = []>(
 export const removeEventListener: <Args extends any[] = []>(event: string, listener: (...args: Args) => any) => void =
   api.removeEventListener;
 
+export const tabsHook: TabsHook = api.tabsHook;
 export const routerHook: RouterHook = api.routerHook;
 export const toaster: Toaster = api.toaster;
 
