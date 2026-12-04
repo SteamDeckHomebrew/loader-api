@@ -1,3 +1,15 @@
+# [1.2.0](https://github.com/SteamDeckHomebrew/loader-api/compare/v1.1.3...v1.2.0) (2026-12-04)
+
+### Bug Fixes
+
+* **ci:** come on man ([bd1e4d3](https://github.com/SteamDeckHomebrew/loader-api/commit/bd1e4d3d36b17ff24902314a86932c8256fc37af))
+* **ci:** remember to say hi to your local microsoft ([e57af3a](https://github.com/SteamDeckHomebrew/loader-api/commit/e57af3a35380707323999bdbe96f05dce1541a3c))
+* **ci:** what ([248c060](https://github.com/SteamDeckHomebrew/loader-api/commit/248c06018b67ed3fc6a7bf9c1baafaf88d715d50))
+
+### Features
+
+* **api:** add tab patching ([e30d3dd](https://github.com/SteamDeckHomebrew/loader-api/commit/e30d3dd9d6c84640abe268858a08cb11ec44e002))
+
 ## [1.1.3](https://github.com/SteamDeckHomebrew/loader-api/compare/v1.1.2...v1.1.3) (2025-11-20)
 
 
